@@ -34,4 +34,4 @@
 
 <h2>📈 GitHub Stats</h2>
 <p><img align="center" src="https://github-readme-stats.vercel.app/api?username=avishkar108&show_icons=true&locale=en" alt="avishkar108" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=avishkar108&" alt="avishkar108" /></p>
+
